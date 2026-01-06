@@ -1,4 +1,4 @@
-package smarttraffic.sensors;
+package sensors;
 
 import java.util.Random;
 import smarttraffic.controller.DensityCalculator;

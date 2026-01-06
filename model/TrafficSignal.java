@@ -1,4 +1,4 @@
-package smarttraffic.model;
+package model;
 
 public class TrafficSignal {
     private String direction;

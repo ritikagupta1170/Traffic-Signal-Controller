@@ -1,4 +1,4 @@
-package smarttraffic.model;
+package model;
 
 public enum SignalLight {
     RED, YELLOW, GREEN;
